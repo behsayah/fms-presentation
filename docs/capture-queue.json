@@ -1,0 +1,169 @@
+[
+  {
+    "target": "members",
+    "title": "تشکیل گروه تولیدمثلی",
+    "group": "ASL0505",
+    "route": "/fms/livestock/groups/6a7c73a0a8a91af49b65e569/details",
+    "files": [
+      "assets/captures/breeding-formation-6a7c73a0.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "sonography",
+    "title": "سونوگرافی گروه تولیدمثلی",
+    "group": "ASL0505",
+    "route": "/fms/livestock/groups/6a7c73a0a8a91af49b65e569/report",
+    "files": [
+      "assets/captures/breeding-sonography-6a7c73a0.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "report:/fms/livestock/available-for-breeding-group",
+    "title": "کاندیدا تشکیل گروه تولید مثلی",
+    "presentationPath": "نقشه نرم‌افزار / دام / گروه‌های تولیدمثلی / گزارشات / کاندیدا تشکیل گروه تولید مثلی",
+    "route": "/fms/livestock/available-for-breeding-group",
+    "files": [
+      "assets/captures/breeding-candidates-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "report:/fms/livestock/performance-for-breeding-group",
+    "title": "بازدهی گروه‌های تولیدمثلی",
+    "presentationPath": "نقشه نرم‌افزار / دام / گروه‌های تولیدمثلی / گزارشات / بازدهی گروه‌های تولیدمثلی",
+    "route": "/fms/livestock/performance-for-breeding-group",
+    "files": [
+      "assets/captures/breeding-performance-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "breeding-specific-report",
+    "title": "گزارش اختصاصی گروه",
+    "group": "ASL0505",
+    "presentationPath": "نقشه نرم‌افزار / دام / گروه‌های تولیدمثلی / گزارشات / گزارش اختصاصی گروه",
+    "route": "/fms/livestock/groups/6a7c73a0a8a91af49b65e569/sonography-action-list",
+    "files": [
+      "assets/captures/breeding-specific-report-6a7c73a0.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "report:/fms/livestock/report-global",
+    "title": "گزارش جامع",
+    "presentationPath": "نقشه نرم‌افزار / دام / گزارشات / گزارش جامع",
+    "route": "/fms/livestock/report-global",
+    "files": [
+      "assets/captures/global-report-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated",
+    "notes": "Selected visible columns include milk production, lactation length, offspring, birth weights, childbirth and abortion counts. Wide report: retain horizontal navigation; this capture contains the current visible column range."
+  },
+  {
+    "target": "batch-vaccination",
+    "title": "واکسیناسیون",
+    "presentationPath": "نقشه نرم‌افزار / دام / عملیات گروهی / واکسیناسیون",
+    "route": "/fms/livestock/batch-actions/vaccination",
+    "files": [
+      "assets/captures/batch-vaccination-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "batch-milking-records",
+    "title": "رکورد شیر",
+    "presentationPath": "نقشه نرم‌افزار / دام / عملیات گروهی / رکورد شیر",
+    "route": "/fms/livestock/batch-actions/milking-records",
+    "files": [
+      "assets/captures/batch-milking-records-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "batch-weighing",
+    "title": "وزن‌کشی گروهی",
+    "presentationPath": "نقشه نرم‌افزار / دام / عملیات گروهی / وزن‌کشی گروهی",
+    "route": "/fms/livestock/batch-actions/weighing",
+    "files": [
+      "assets/captures/batch-weighing-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "nutrition-recipe-selected",
+    "title": "جیره‌نویسی",
+    "presentationPath": "نقشه نرم‌افزار / خوراک و انبار / جیره‌نویسی",
+    "route": "/fms/feeding/nutrition-recipes/form;id=6a204dbe4191848544e5b417",
+    "files": [
+      "assets/captures/nutrition-recipe-selected.jpg",
+      "assets/captures/nutrition-recipe-69f0fec4-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated",
+    "additionalRoutes": [
+      "/fms/feeding/nutrition-recipes/form;id=69f0fec4ffd5aa5d2041d42b"
+    ]
+  },
+  {
+    "target": "report:/fms/feeding/consumption/periodic-report",
+    "title": "گزارش مصرف دوره‌ای",
+    "presentationPath": "نقشه نرم‌افزار / خوراک و انبار / گزارشات / گزارش مصرف دوره‌ای",
+    "route": "/fms/feeding/consumption/periodic-report",
+    "files": [
+      "assets/captures/feed-periodic-consumption-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "report:/fms/feeding/warehouse/report/transition",
+    "title": "گزارش رسید / حواله",
+    "presentationPath": "نقشه نرم‌افزار / خوراک و انبار / گزارشات / گزارش رسید / حواله",
+    "route": "/fms/feeding/warehouse/report/transition",
+    "files": [
+      "assets/captures/warehouse-transition-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "report:/fms/feeding/consumption/tmr-by-commodities-report",
+    "title": "گزارش توزیع TMR با مواد اولیه",
+    "presentationPath": "نقشه نرم‌افزار / خوراک و انبار / گزارشات / گزارش توزیع TMR با مواد اولیه",
+    "route": "/fms/feeding/consumption/tmr-by-commodities-report",
+    "files": [
+      "assets/captures/tmr-commodities-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "feed-distribution-selected",
+    "title": "توزیع خوراک",
+    "presentationPath": "نقشه نرم‌افزار / خوراک و انبار / توزیع خوراک",
+    "route": "/fms/feeding/consumption/form;id=6b1d551241b677352705e747",
+    "files": [
+      "assets/captures/feed-distribution-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "report:/fms/reports/sales/detail",
+    "title": "فروش محصولات",
+    "presentationPath": "نقشه نرم‌افزار / فروش / گزارشات / فروش محصولات",
+    "route": "/fms/reports/sales/detail",
+    "files": [
+      "assets/captures/sales-products-report-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated"
+  },
+  {
+    "target": "milking-entry-selected",
+    "title": "ثبت شیردوشی",
+    "presentationPath": "نقشه نرم‌افزار / فروش / تولید شیر / ثبت شیردوشی",
+    "route": "/fms/products/milk/milking/form",
+    "files": [
+      "assets/captures/milking-entry-selected.jpg"
+    ],
+    "status": "selected-by-owner; integrated",
+    "notes": "Selected entry form; values currently zero and species/shift not selected. No data was submitted."
+  }
+]

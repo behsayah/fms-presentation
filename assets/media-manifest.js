@@ -13,7 +13,7 @@ window.FMS_MEDIA = {
     "assets/captures/veterinary-form.jpg"
   ],
   "milking-entry": [
-    "assets/captures/milking-form.jpg"
+    "assets/captures/milking-entry-selected.jpg"
   ],
   "productrequest": [
     "assets/captures/product-sales-form.jpg"
@@ -28,10 +28,11 @@ window.FMS_MEDIA = {
     "assets/captures/animal-sales-list.jpg"
   ],
   "recipe": [
-    "assets/captures/feed-recipes.jpg"
+    "assets/captures/nutrition-recipe-selected.jpg",
+    "assets/captures/nutrition-recipe-69f0fec4-selected.jpg"
   ],
   "distribution": [
-    "assets/captures/feed-distribution.jpg"
+    "assets/captures/feed-distribution-selected.jpg"
   ],
   "inventory": [
     "assets/captures/warehouse-list.jpg"
@@ -66,7 +67,7 @@ window.FMS_MEDIA = {
     "assets/captures/birth-maturity-report.jpg"
   ],
   "report:/fms/reports/sales/detail": [
-    "assets/captures/sales-detail-report.jpg"
+    "assets/captures/sales-products-report-selected.jpg"
   ],
   "report:/fms/reports/sales/debt": [
     "assets/captures/debt-report.jpg"
@@ -100,5 +101,44 @@ window.FMS_MEDIA = {
   ],
   "monitor-groupchart": [
     "assets/captures/monitor-breeding-chart.jpg"
+  ],
+  "members": [
+    "assets/captures/breeding-formation-6a7c73a0.jpg"
+  ],
+  "sonography": [
+    "assets/captures/breeding-sonography-6a7c73a0.jpg"
+  ],
+  "report:/fms/livestock/available-for-breeding-group": [
+    "assets/captures/breeding-candidates-selected.jpg"
+  ],
+  "report:/fms/livestock/performance-for-breeding-group": [
+    "assets/captures/breeding-performance-selected.jpg"
+  ],
+  "report:/fms/livestock/groups/6a7c73a0a8a91af49b65e569/sonography-action-list": [
+    "assets/captures/breeding-specific-report-6a7c73a0.jpg"
+  ],
+  "report:/fms/livestock/report-global": [
+    "assets/captures/global-report-selected.jpg"
+  ],
+  "batch-1": [
+    "assets/captures/batch-vaccination-selected.jpg"
+  ],
+  "batch-5": [
+    "assets/captures/batch-milking-records-selected.jpg"
+  ],
+  "batch-6": [
+    "assets/captures/batch-weighing-selected.jpg"
+  ],
+  "report:/fms/feeding/consumption/periodic-report": [
+    "assets/captures/feed-periodic-consumption-selected.jpg"
+  ],
+  "report:/fms/feeding/warehouse/report/transition": [
+    "assets/captures/warehouse-transition-selected.jpg"
+  ],
+  "report:/fms/feeding/consumption/tmr-by-commodities-report": [
+    "assets/captures/tmr-commodities-selected.jpg"
+  ],
+  "candidates": [
+    "assets/captures/breeding-candidates-selected.jpg"
   ]
 };
