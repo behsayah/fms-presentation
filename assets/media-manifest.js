@@ -97,5 +97,8 @@ window.FMS_MEDIA = {
   ],
   "monitor-groups": [
     "assets/captures/monitor-breeding-cards.jpg"
+  ],
+  "monitor-groupchart": [
+    "assets/captures/monitor-breeding-chart.jpg"
   ]
 };
