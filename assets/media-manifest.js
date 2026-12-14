@@ -117,7 +117,7 @@ window.FMS_MEDIA = {
     "assets/captures/breeding-specific-report-6a7c73a0.jpg"
   ],
   "report:/fms/livestock/report-global": [
-    "assets/captures/global-report-selected.jpg"
+    "assets/captures/global-report-all-columns.svg"
   ],
   "batch-1": [
     "assets/captures/batch-vaccination-selected.jpg"
@@ -139,5 +139,8 @@ window.FMS_MEDIA = {
   ],
   "candidates": [
     "assets/captures/breeding-candidates-selected.jpg"
+  ],
+  "report:/fms/livestock/available-for-breeding-group-report": [
+    "assets/captures/breeding-waiting-report-selected.jpg"
   ]
 };
