@@ -94,5 +94,8 @@ window.FMS_MEDIA = {
   ],
   "monitor-mortality": [
     "assets/captures/monitor-mortality-table.jpg"
+  ],
+  "monitor-groups": [
+    "assets/captures/monitor-breeding-cards.jpg"
   ]
 };
