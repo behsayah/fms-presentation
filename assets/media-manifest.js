@@ -1,8 +1,9 @@
 window.FMS_MEDIA = {
   "monitoring": [
-    "assets/captures/dashboard-top.jpg",
-    "assets/captures/dashboard-middle.jpg",
-    "assets/captures/dashboard-lower.jpg"
+    "assets/captures/monitor-milk-chart.jpg",
+    "assets/captures/monitor-inventory-chart.jpg",
+    "assets/captures/monitor-due-table.jpg",
+    "assets/captures/monitor-mortality-table.jpg"
   ],
   "profile": [
     "assets/captures/animal-adult-profile.jpg",
@@ -83,13 +84,15 @@ window.FMS_MEDIA = {
     "assets/captures/water-report.jpg"
   ],
   "monitor-milk": [
-    "assets/captures/dashboard-top.jpg",
-    "assets/captures/dashboard-middle.jpg"
+    "assets/captures/monitor-milk-chart.jpg"
   ],
   "monitor-inventory": [
-    "assets/captures/dashboard-middle.jpg"
+    "assets/captures/monitor-inventory-chart.jpg"
   ],
   "monitor-due": [
-    "assets/captures/dashboard-lower.jpg"
+    "assets/captures/monitor-due-table.jpg"
+  ],
+  "monitor-mortality": [
+    "assets/captures/monitor-mortality-table.jpg"
   ]
 };
