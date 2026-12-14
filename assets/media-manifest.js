@@ -28,7 +28,6 @@ window.FMS_MEDIA = {
     "assets/captures/animal-sales-list.jpg"
   ],
   "recipe": [
-    "assets/captures/nutrition-recipe-selected.jpg",
     "assets/captures/nutrition-recipe-69f0fec4-selected.jpg"
   ],
   "distribution": [

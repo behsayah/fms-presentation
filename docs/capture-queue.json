@@ -97,13 +97,16 @@
     "presentationPath": "نقشه نرم‌افزار / خوراک و انبار / جیره‌نویسی",
     "route": "/fms/feeding/nutrition-recipes/form;id=6a204dbe4191848544e5b417",
     "files": [
-      "assets/captures/nutrition-recipe-selected.jpg",
       "assets/captures/nutrition-recipe-69f0fec4-selected.jpg"
     ],
     "status": "selected-by-owner; integrated",
     "additionalRoutes": [
       "/fms/feeding/nutrition-recipes/form;id=69f0fec4ffd5aa5d2041d42b"
-    ]
+    ],
+    "excludedFiles": [
+      "assets/captures/nutrition-recipe-selected.jpg"
+    ],
+    "notes": "First capture was blank; excluded from presentation. Second selected recipe is active."
   },
   {
     "target": "report:/fms/feeding/consumption/periodic-report",
