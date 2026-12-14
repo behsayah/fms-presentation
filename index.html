@@ -83,7 +83,7 @@ h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,3.7vw,64px);font-weight:800;line-hei
 </div></footer></div>
 <div id="overlay-root"></div><div id="settings-root"></div>
 <input type="file" id="report-image-input" accept="image/*" hidden>
-<script src="assets/media-manifest.js?v=20261214-nav1"></script>
+<script src="assets/media-manifest.js?v=20261214-profile1"></script>
 <script>
 let pendingReportImage=null;
 const photo={assaf:'assets/assaf.jpg',lacaune:'assets/lacaune.jpg',saanen:'assets/saanen.jpg',alpine:'assets/alpine.jpg'};
@@ -143,7 +143,7 @@ const breedingReports=[{"id": "breeding-report-0", "title": "کاندیدا تش
 livestockReports.forEach(n=>n.isReport=true);
 const modules=[
 {id:'livestock',title:'دام',short:'پروفایل، تولیدمثل و عملیات گروهی',icon:'hoof',color:'#54e5d4',desc:'اطلاعات دام، دامپزشکی و عملیات گله را دنبال کنید.',photo:'assaf',children:[
-leaf('profile','پروفایل دام','شناسایی دام و سوابق آن','/fms/livestock/list',['پلاک و شناسایی دام','والدین و سوابق وزن','جابه‌جایی و مراحل زندگی'],'id'),
+leaf('profile','پروفایل دام','شناسایی دام و سوابق آن','/fms/livestock/profile/6374a9ac3276e7039407dd49',['پلاک و شناسایی دام','والدین و سوابق وزن','جابه‌جایی و مراحل زندگی'],'id'),
 {id:'breeding',title:'گروه‌های تولیدمثلی',short:'از انتخاب دام تا نتیجه زایش',icon:'group',desc:'اعضای گروه و نتایج دوره را کنار هم دنبال کنید.',children:[
 leaf('candidates','دام‌های کاندیدا','آماده‌سازی گروه بعدی','/fms/livestock/available-for-breeding-group',['مرور فهرست کاندیداها','انتخاب دام توسط مسئول گله'],'hoof'),
 leaf('members','تشکیل گروه','ثبت و پیگیری اعضای گروه','/fms/livestock/groups',['اعضای اولیه گروه','تغییرات و سوابق گروه'],'group'),

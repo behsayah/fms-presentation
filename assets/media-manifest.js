@@ -6,8 +6,8 @@ window.FMS_MEDIA = {
     "assets/captures/monitor-mortality-table.jpg"
   ],
   "profile": [
-    "assets/captures/animal-adult-profile.jpg",
-    "assets/captures/animal-adult-records.jpg"
+    "assets/captures/profile-6374a9ac-summary.jpg",
+    "assets/captures/profile-6374a9ac-records.jpg"
   ],
   "veterinary": [
     "assets/captures/veterinary-form.jpg"
