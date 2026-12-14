@@ -229,7 +229,7 @@ const reportGroups=[
 {title:'حضور و ساعات کاری',icon:'clock',reports:personnelReports}];
 const featuredByRoute=(list,routes)=>routes.map(route=>list.find(n=>n.route===route)).filter(Boolean);
 reportGroups.push(
-{title:'مالی',icon:'sale',summary:'جمع‌بندی فروش و مطالبات با گزارش‌های موجود FMS',reports:featuredByRoute(salesReports,['/fms/reports/sales/detail','/fms/reports/sales/debt','/fms/reports/sales/milk-production-and-sales'])},
+{title:'مالی',icon:'sale',summary:'مرور فروش، مطالبات، مصرف خوراک، گردش انبار و تولید؛ اطلاعات مؤثر بر تصمیم‌های مالی مزرعه',reports:[...featuredByRoute(salesReports,['/fms/reports/sales/detail','/fms/reports/sales/debt','/fms/reports/sales/milk-production-and-sales']),...featuredByRoute(feedingReports,['/fms/feeding/consumption/periodic-report','/fms/feeding/consumption/tmr-by-commodities-report','/fms/feeding/warehouse/report/transition']),...milkReports]},
 {title:'پرورش',icon:'hoof',summary:'جمع‌بندی عملکرد گله، تولیدمثل و تولید',reports:featuredByRoute(livestockReports,['/fms/livestock/report-global','/fms/livestock/performance-for-breeding-group','/fms/livestock/milking-period-report','/fms/livestock/childbirth-report','/fms/livestock/child-survival-report','/fms/livestock/mortalities-report','/fms/livestock/available-for-breeding-group-report'])}
 );
 const reportAssetId=n=>'report:'+(n.routeTemplate||n.route);
